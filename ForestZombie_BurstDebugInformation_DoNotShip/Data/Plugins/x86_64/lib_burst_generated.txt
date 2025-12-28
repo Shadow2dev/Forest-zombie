@@ -61,7 +61,7 @@ Library: F:\Unity\NewGame\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst_generat
 --assembly-defines=System.Xml;
 --assembly-defines=System;
 --assembly-defines=mscorlib;
---linker-options=PdbAltPath="NewGame_Data/Plugins/x86_64/lib_burst_generated.pdb"
+--linker-options=PdbAltPath="ForestZombie_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=F:\Unity\NewGame\Temp\Burst
 --key-folder=D:/Unity/Hub/Editor/2022.3.21f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
@@ -160,7 +160,7 @@ Library: F:\Unity\NewGame\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst_generat
 --assembly-defines=System.Xml;
 --assembly-defines=System;
 --assembly-defines=mscorlib;
---linker-options=PdbAltPath="NewGame_Data/Plugins/x86_64/lib_burst_generated.pdb"
+--linker-options=PdbAltPath="ForestZombie_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=F:\Unity\NewGame\Temp\Burst
 --key-folder=D:/Unity/Hub/Editor/2022.3.21f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
@@ -261,7 +261,7 @@ Library: F:\Unity\NewGame\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst_generat
 --assembly-defines=System.Xml;
 --assembly-defines=System;
 --assembly-defines=mscorlib;
---linker-options=PdbAltPath="NewGame_Data/Plugins/x86_64/lib_burst_generated.pdb"
+--linker-options=PdbAltPath="ForestZombie_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=F:\Unity\NewGame\Temp\Burst
 --key-folder=D:/Unity/Hub/Editor/2022.3.21f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
@@ -335,7 +335,7 @@ Library: F:\Unity\NewGame\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst_generat
 --assembly-defines=System.Xml;
 --assembly-defines=System;
 --assembly-defines=mscorlib;
---linker-options=PdbAltPath="NewGame_Data/Plugins/x86_64/lib_burst_generated.pdb"
+--linker-options=PdbAltPath="ForestZombie_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=F:\Unity\NewGame\Temp\Burst
 --key-folder=D:/Unity/Hub/Editor/2022.3.21f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
